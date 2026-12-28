@@ -1,0 +1,57 @@
+# --- FortuneCode backup rules ---
+# Dependencies and generated output
+node_modules/
+.next/
+.nuxt/
+.output/
+.turbo/
+.cache/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.dart_tool/
+.gradle/
+.expo/
+.vercel/
+.pnpm-store/
+.hyperframes/cache/
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.credentials*
+credentials*.json
+service-account*.json
+client_secret*.json
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.vc
+id_rsa*
+.dev.vars
+# Local databases, sessions and dumps
+*.sqlite
+*.sqlite3
+*.db
+*.dmp
+*.dump
+.wwebjs_auth/
+.wwebjs_cache/
+baileys_auth*/
+# Machine files
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+~$*
+*.log
+.claude/settings.local.json
+.claude/worktrees/
