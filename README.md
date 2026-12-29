@@ -1,5 +1,7 @@
 # صوت+ (Volume Boost)
 
+A small Windows system-tray app that boosts system-wide volume up to 400%, through the preamp of Equalizer APO.
+
 برنامج ديسكتوب صغير لويندوز يعيش في الـ **System Tray** ويعلّي صوت النظام كله
 فوق الـ 100% (لحد 400%)، عن طريق التحكّم في **Preamp** الخاص بـ Equalizer APO.
 
@@ -46,3 +48,7 @@ py -m PyInstaller --onefile --noconsole --name "VolumeBoost" app.py
 ```powershell
 py -m unittest discover -s tests -p "test_*.py"
 ```
+
+## License
+
+[MIT](LICENSE)
